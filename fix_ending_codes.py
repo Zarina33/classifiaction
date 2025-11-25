@@ -25,7 +25,7 @@ print("ИСПРАВЛЕНИЕ КОДОВ")
 print("="*100)
 
 # Загружаем исправленный датасет
-df = pd.read_csv('/home/zarina/Work/RPA/final_dataset_corrected.csv')
+df = pd.read_csv('/home/zarina/Work/RPA/data/final_dataset_corrected.csv')
 print(f"\nИсходный датасет: {len(df)} строк")
 
 # Коды, которые нужно исправить (заканчиваются на 2 → меняем на 1)

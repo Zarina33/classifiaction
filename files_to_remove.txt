@@ -1,0 +1,12 @@
+data/final_dataset.txt
+data/filtered_transactions.txt
+data/dataset_with_purposes.txt
+data/modified_transactions.txt
+data/modified_transactions.csv
+data/filtered_transactions.csv
+data/dataset_with_purposes.csv
+data/final_dataset_corrected.csv
+data/final_dataset.csv
+data/dataset_with_purposes_corrected_final.csv
+final_dataset_fixed.csv
+data/dataset_with_purposes_corrected.csv

@@ -3,8 +3,6 @@ data/
 dataset/
 
 # Large data files
-*.txt
-*.csv
 *.jsonl
 *.parquet
 
