@@ -1,0 +1,44 @@
+# Data directories
+data/
+dataset/
+
+# Large data files
+*.txt
+*.csv
+*.jsonl
+*.parquet
+
+# Model files
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Output directories
+outputs/
+logs/
+checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# HuggingFace cache
+.cache/
+wandb/
