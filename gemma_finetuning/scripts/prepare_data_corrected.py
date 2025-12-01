@@ -195,7 +195,7 @@ def save_datasets(train, val, test, output_dir):
         'class_distribution': train['OperCode'].value_counts().to_dict(),
         'min_samples_per_class': MIN_SAMPLES_PER_CLASS,
         'random_seed': RANDOM_SEED,
-        'source_file': 'final_dataset_fixed.csv',
+        'source_file': '/home/ubuntu/BDigital/Work/rpa/classifiaction/final_dataset_fixed.csv',
         'data_corrected': True
     }
     
@@ -210,7 +210,7 @@ def main():
     print("=" * 80)
     
     # Пути
-    input_file = Path(__file__).parent.parent.parent / 'final_dataset_fixed.csv'
+    input_file = Path(__file__).parent.parent.parent / '/home/ubuntu/BDigital/Work/rpa/classifiaction/final_dataset_fixed.csv'
     output_dir = Path(__file__).parent.parent / 'data'
     
     print(f"\n📁 Входной файл: {input_file}")

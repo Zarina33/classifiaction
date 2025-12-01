@@ -47,9 +47,9 @@
     "20231": 165,
     "41601": 150,
     "20141": 141,
-    "20501": 128,
     "40201": 128,
     "10111": 128,
+    "20501": 128,
     "40501": 124,
     "21121": 116,
     "70121": 112,
@@ -69,8 +69,8 @@
     "21411": 28,
     "40601": 26,
     "20051": 21,
-    "20341": 21,
     "30151": 21,
+    "20341": 21,
     "90101": 19,
     "21101": 13,
     "20321": 12,
@@ -79,6 +79,6 @@
   },
   "min_samples_per_class": 10,
   "random_seed": 42,
-  "source_file": "final_dataset_fixed.csv",
+  "source_file": "/home/ubuntu/BDigital/Work/rpa/classifiaction/final_dataset_fixed.csv",
   "data_corrected": true
 }

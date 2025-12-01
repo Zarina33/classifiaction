@@ -57,8 +57,8 @@ BNB_4BIT_COMPUTE_DTYPE = "bfloat16"
 BNB_4BIT_QUANT_TYPE = "nf4"
 
 # Обучение
-BATCH_SIZE = 1                 # Уменьшаем до 1 для экономии памяти
-GRADIENT_ACCUMULATION = 16     # Увеличиваем accumulation (эффективный batch = 1 * 16 = 16)
+BATCH_SIZE = 12                 # Уменьшаем до 1 для экономии памяти
+GRADIENT_ACCUMULATION = 2     # Увеличиваем accumulation (эффективный batch = 1 * 16 = 16)
 LEARNING_RATE = 2e-4
 NUM_EPOCHS = 3
 MAX_SEQ_LENGTH = 384           # Уменьшаем с 512 до 384
